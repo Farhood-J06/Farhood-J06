@@ -17,6 +17,7 @@ I am interested in the intersection of electronics, digital systems, control, an
 | --- | --- |
 | [Real-Time Power Electronics Simulation](https://github.com/Farhood-J06/Real-Time-Power-Electronics-Simulation) | MATLAB/Simulink desktop real-time benchmarks for electrical circuits, converters and predictive direct power control, with archived measurements and reproducible analysis. Co-developed with Alborz Seifaei. |
 | [Engineering Calculator](https://github.com/Farhood-J06/Engineering-Calculator) | A C11 scientific calculator with expression parsing, history, ASCII plots, and automated tests. Co-developed with Alborz Seifaei. |
+| [Digital Communications Lab](https://github.com/Farhood-J06/Digital-Communications-Lab) | Python and MATLAB simulations of PCM, digital modulation, equalization and long-frame carrier tracking, using synthetic data and reproducible benchmarks. |
 
 ## Tools & technical experience
 
