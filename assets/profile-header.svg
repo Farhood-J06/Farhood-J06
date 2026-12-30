@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+<title id="title">Farhood Jahanian</title><desc id="desc">Electrical engineering, control and sustainable energy</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#101c2d"/><stop offset="1" stop-color="#1a3446"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#59899c" stroke-opacity=".13"/></pattern></defs>
+<rect width="1200" height="240" rx="20" fill="url(#b)"/><rect width="1200" height="240" rx="20" fill="url(#grid)"/>
+<path d="M760 68h82v50h76v-37h101v50h107 M760 176h80v-38h85v45h120v-28h82" fill="none" stroke="#6ed4b5" stroke-width="2.5" opacity=".55"/>
+<circle cx="842" cy="68" r="5" fill="#6ed4b5"/><circle cx="918" cy="118" r="5" fill="#6ed4b5"/><circle cx="1019" cy="81" r="5" fill="#6ed4b5"/><circle cx="925" cy="183" r="5" fill="#6ed4b5"/><circle cx="1045" cy="155" r="5" fill="#6ed4b5"/>
+<text x="52" y="72" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#6ed4b5">ELECTRICAL ENGINEERING</text>
+<text x="52" y="137" font-family="Arial,sans-serif" font-size="52" font-weight="700" fill="#f2f7fa">Farhood Jahanian</text>
+<text x="54" y="181" font-family="Arial,sans-serif" font-size="22" fill="#b9ceda">Control · Electronics · Real-time simulation</text>
+</svg>
